@@ -162,4 +162,4 @@ The same author maintains review Actors for other hotel sites. Each one keeps th
 
 ## License
 
-The example code is available under the [MIT license](LICENSE). Sample data is included only to show the output format.
+The example code is available under the [MIT license](LICENSE). The license does not cover the sample data in `sample/` or the Apify Actor itself. Sample data is included only to show the output format.
