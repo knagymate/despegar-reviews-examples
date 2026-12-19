@@ -1,0 +1,11 @@
+{
+  "startUrls": [
+    {
+      "url": "https://www.us.despegar.com/hotels/h-320954/surf-olas-altas-puerto+escondido"
+    }
+  ],
+  "enabledProviders": [
+    "DESPEGAR"
+  ],
+  "maxReviewsPerHotel": 50
+}

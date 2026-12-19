@@ -1,0 +1,11 @@
+{
+  "startUrls": [
+    {
+      "url": "https://www.decolar.com/hoteis/h-345543/hilton-rio-de-janeiro-copacabana-rio+de+janeiro"
+    }
+  ],
+  "enabledProviders": [
+    "DESPEGAR"
+  ],
+  "maxReviewsPerHotel": 50
+}
